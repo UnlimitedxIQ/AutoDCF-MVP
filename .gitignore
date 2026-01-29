@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.venv/
+output/*
+!output/.gitkeep
+logs/*
+!logs/.gitkeep
+*.log

@@ -1,0 +1,18 @@
+openai:
+  model: "gpt-4o-mini"
+telegram:
+  reply_prefix: "Creating DCF Model\nCompetitors Chosen:\n"
+template:
+  path: "templates/dcf_template.xlsm"
+  output_dir: "output"
+  sheet_name: "DCF"
+  ticker_cell: "L13"
+  competitor_cells:
+    - "L22"
+    - "L23"
+    - "L24"
+    - "L25"
+    - "L26"
+    - "L27"
+  ticker_format: "NASDAQGS:{ticker}"
+  competitor_format: "NASDAQGS:{ticker}"
